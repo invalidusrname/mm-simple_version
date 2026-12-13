@@ -12,4 +12,4 @@ gem "rspec", "~> 3.13"
 gem "rubocop", "~> 1.92"
 
 gem "rubocop-rake", "~> 0.7.1"
-gem "rubocop-rspec", "~> 3.10.2"
+gem "rubocop-rspec", "~> 3.11.0"
